@@ -1,0 +1,10 @@
+나눔손글씨 고딕 아니고 고딩 (Nanum GoDigANiGoGoDing)
+Copyright © 2019 NAVER Corporation. All rights reserved.
+Font created by CLOVA AI OCR Team.
+
+본 패치에는 네이버(NAVER)에서 제공하는 '나눔손글씨 고딕 아니고 고딩' 글꼴이 적용되어 있습니다.
+나눔글꼴의 지적재산권은 네이버 및 네이버문화재단에 있습니다.
+
+- 개인 및 기업 사용자를 포함한 모든 사용자에게 무료로 제공되며 자유롭게 수정하고 재배포할 수 있습니다.
+- 단, 글꼴 자체를 유료로 판매하는 것은 금지되며, 나눔글꼴은 본 저작권 안내와 라이선스 전문을 포함해서 다른 소프트웨어와 번들하거나 재배포 또는 판매가 가능합니다.
+- 출처 및 상세 라이선스: https://hangeul.naver.com/font
